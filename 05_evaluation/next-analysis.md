@@ -1,4 +1,4 @@
-# **Remaining Analysis**
+# **Association and Participation Analysis**
 
 ### *Why do this next?*
 
@@ -28,4 +28,4 @@ DNP does not explain why a player skipped a drill. Group differences could refle
 
 I will combine the held-out model results, drill associations and participation comparisons to answer the research question. I will report sample sizes, errors against the baseline, inconsistent results and the effect of selecting players with observed production. No causal effects or reliable future-class predictions will be claimed from these analyses.
 
-This document records the planned next work. The association and DNP cells are now implemented but have not been run in Colab. No findings from them are available yet.
+This document records the analysis design, which has now been implemented and run. The association and DNP cells have been run in Colab and saved in commit b3726ae. Findings are recorded in final-evaluation.md; no further model tuning was added.
